@@ -2,11 +2,13 @@
 
 ### Computer Science Graduate | Software Development | AI & Data Analysis
 
-I'm a Computer Science graduate from Lebanese International University, with a strong foundation in programming, software development, and problem-solving.
+I'm a Computer Science graduate from Lebanese International University with a strong foundation in programming, software development, and problem-solving.
 
-Through academic and personal projects, I've gained practical experience building web and mobile applications, working with different technologies, and exploring machine learning concepts.
+Through academic and personal projects, I've gained hands-on experience developing web and mobile applications, as well as applying machine learning techniques using Python.
 
-I'm interested in software development and opportunities involving artificial intelligence and data analysis. I'm always eager to learn, improve my technical skills, and take on new challenges.
+I'm particularly interested in **Artificial Intelligence, Machine Learning, and Data Analysis**, while remaining open to opportunities in **Software Development and Quality Assurance**.
+
+I enjoy learning new technologies, exploring technical challenges, and turning ideas into practical solutions.
 
 ---
 
@@ -18,24 +20,20 @@ Class of 2026 · Graduated with Distinction
 
 ## 💻 Technical Skills
 
-**Programming Languages**
-- Python, Java, C++, C#, PHP, JavaScript, Dart
+**Programming Languages**  
+Python · Java · C · C++ · C# · PHP · JavaScript · Dart
 
-**Web Development**
-- HTML, CSS, JavaScript, React, Node.js, Laravel
+**Web Development**  
+HTML · CSS · React · Node.js · Laravel
 
-**Mobile Development**
-- Flutter, Dart
+**Mobile Development**  
+Flutter
 
-**Frameworks & Tools**
-- Filament, Git, GitHub, Visual Studio Code, Android Studio
+**Frameworks & Tools**  
+Filament · Git · GitHub · Visual Studio Code · Android Studio
 
-**Core Competencies**
-- Problem-solving
-- Analytical thinking
-- Attention to detail
-- Adaptability
-- Teamwork
+**Core Competencies**  
+Problem-solving · Analytical Thinking · Attention to Detail · Adaptability · Teamwork
 
 ## 🚀 Featured Projects
 
@@ -75,10 +73,7 @@ A web application for exploring and tracking movies and TV shows, featuring:
 ### 4. Breast Cancer Prediction
 **Python · Machine Learning · Scikit-learn**
 
-A machine learning classification project exploring and comparing different predictive models:
-- Logistic Regression
-- Decision Tree
-- Random Forest
+A supervised machine learning project using Python and Scikit-learn to explore and compare classification models for breast cancer diagnosis prediction.
 
 [View Repository](https://github.com/Leia7531/breast-cancer-prediction)
 
