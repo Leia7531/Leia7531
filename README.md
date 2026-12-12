@@ -44,7 +44,7 @@ A full-stack e-commerce platform developed as a university senior project, featu
 - Product browsing and management.
 - User authentication and shopping cart functionality.
 - Order management and an administrative dashboard.
-- An integrated customer-support chat assistant.
+- An integrated predefined customer-support chat assistant.
 
 [View Repository](https://github.com/Leia7531/paw-mart)
 
