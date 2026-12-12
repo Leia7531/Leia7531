@@ -1,4 +1,4 @@
-# Hi, I'm Leia Hasan Kanaan 👋
+# Hi, I'm Leia Kanaan 👋
 
 ### Computer Science Graduate | Software Development | AI & Data Analysis
 
